@@ -75,3 +75,10 @@ truth polygons, and complete predictions.
 
 The released path completed a DDP optimizer step and loaded the released model
 state for direct final-Parquet inference before release.
+
+## License
+
+The original ADOPD2026 adapter code is licensed under
+[Apache License 2.0](../../LICENSE). SAM3/SAM3.1 and all base or fine-tuned
+checkpoint weights retain their upstream terms; see the
+[third-party notices](../../THIRD_PARTY_NOTICES.md) and `upstream.json`.

@@ -1,3 +1,6 @@
+# Copyright 2026 ADOPD2026 Authors
+# SPDX-License-Identifier: Apache-2.0
+
 """Launch one-node SAM3 training from the release configuration."""
 
 from __future__ import annotations

@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# Copyright 2026 ADOPD2026 Authors
+# SPDX-License-Identifier: Apache-2.0
 """Reject private paths, credentials, and non-release artifacts."""
 
 from __future__ import annotations

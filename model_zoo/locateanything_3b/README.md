@@ -153,3 +153,10 @@ generation.
 The release validation completed a rank-16 text-box LoRA optimizer step with
 2-GPU DDP and a full polygon optimizer step with 2-GPU FSDP. Both released
 checkpoints then produced JSONL directly from the final validation Parquet.
+
+## License
+
+The original ADOPD2026 adapter code is licensed under
+[Apache License 2.0](../../LICENSE). Eagle/LocateAnything, compatibility
+overlays, base models, and checkpoint weights retain their upstream terms; see
+the [third-party notices](../../THIRD_PARTY_NOTICES.md) and `upstream.json`.

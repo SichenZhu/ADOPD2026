@@ -1,3 +1,6 @@
+# Copyright 2026 ADOPD2026 Authors
+# SPDX-License-Identifier: Apache-2.0
+
 """Shared public-data interfaces for ADOPD model training and evaluation."""
 
 from .dataset import ADOPDParquetDataset, ADOPDSample

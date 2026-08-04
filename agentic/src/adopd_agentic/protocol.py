@@ -1,3 +1,6 @@
+# Copyright 2026 ADOPD2026 Authors
+# SPDX-License-Identifier: Apache-2.0
+
 """OpenAI-compatible two-pass grouping protocol used by the paper workflow."""
 
 from __future__ import annotations

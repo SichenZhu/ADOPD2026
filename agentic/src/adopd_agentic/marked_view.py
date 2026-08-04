@@ -1,3 +1,6 @@
+# Copyright 2026 ADOPD2026 Authors
+# SPDX-License-Identifier: Apache-2.0
+
 """Set-of-Marks rendering for numbered detector proposals."""
 
 from __future__ import annotations

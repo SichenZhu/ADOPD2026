@@ -113,3 +113,10 @@ absent from the selected taxonomy. Those rows must not enter an accuracy denomin
 
 The released rank-32 adapter completed a real optimizer step with 2-GPU DDP and
 then produced mask-level records from the final validation Parquet schema.
+
+## License
+
+The original ADOPD2026 adapter code is licensed under
+[Apache License 2.0](../../LICENSE). Eagle/LocateAnything, compatibility
+overlays, base models, and checkpoint weights retain their upstream terms; see
+the [third-party notices](../../THIRD_PARTY_NOTICES.md) and `upstream.json`.

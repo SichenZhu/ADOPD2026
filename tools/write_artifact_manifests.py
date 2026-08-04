@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# Copyright 2026 ADOPD2026 Authors
+# SPDX-License-Identifier: Apache-2.0
 """Write deterministic size and SHA-256 manifests for model repository trees."""
 
 from __future__ import annotations

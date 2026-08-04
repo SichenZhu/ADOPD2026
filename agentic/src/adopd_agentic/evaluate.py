@@ -1,3 +1,6 @@
+# Copyright 2026 ADOPD2026 Authors
+# SPDX-License-Identifier: Apache-2.0
+
 """Run the paper's marked-view grouping pipeline over ADOPD Parquet rows."""
 
 from __future__ import annotations

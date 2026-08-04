@@ -1,3 +1,6 @@
+# Copyright 2026 ADOPD2026 Authors
+# SPDX-License-Identifier: Apache-2.0
+
 """Framework-neutral target conversion for ADOPD annotations."""
 
 from __future__ import annotations

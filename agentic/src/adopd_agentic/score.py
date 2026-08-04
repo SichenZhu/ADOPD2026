@@ -1,3 +1,6 @@
+# Copyright 2026 ADOPD2026 Authors
+# SPDX-License-Identifier: Apache-2.0
+
 """Aggregate the latest per-page results from one or more agentic JSONL files."""
 
 from __future__ import annotations

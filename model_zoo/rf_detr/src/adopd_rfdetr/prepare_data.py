@@ -1,3 +1,6 @@
+# Copyright 2026 ADOPD2026 Authors
+# SPDX-License-Identifier: Apache-2.0
+
 """Build the Roboflow-COCO layout consumed by RF-DETR."""
 
 from __future__ import annotations

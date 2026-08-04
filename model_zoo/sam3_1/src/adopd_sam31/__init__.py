@@ -1,3 +1,6 @@
+# Copyright 2026 ADOPD2026 Authors
+# SPDX-License-Identifier: Apache-2.0
+
 """SAM3.1 adapters for the published ADOPD dataset."""
 
 from typing import TYPE_CHECKING

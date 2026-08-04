@@ -1,3 +1,6 @@
+# Copyright 2026 ADOPD2026 Authors
+# SPDX-License-Identifier: Apache-2.0
+
 """Run RF-DETR over a public split while preserving per-image predictions."""
 
 from __future__ import annotations

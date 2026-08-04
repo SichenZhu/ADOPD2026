@@ -104,3 +104,10 @@ The staged files are PyTorch Lightning checkpoints, not RF-DETR's separate
 
 Both architecture/task pairs completed DDP training and released-weight
 inference against the final Parquet schema before release.
+
+## License
+
+The original ADOPD2026 adapter code is licensed under
+[Apache License 2.0](../../LICENSE). RF-DETR and all base or fine-tuned
+checkpoint weights retain their upstream terms; see the
+[third-party notices](../../THIRD_PARTY_NOTICES.md) and `upstream.json`.

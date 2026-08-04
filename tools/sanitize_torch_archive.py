@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# Copyright 2026 ADOPD2026 Authors
+# SPDX-License-Identifier: Apache-2.0
 """Copy a PyTorch ZIP checkpoint while redacting private pickle strings."""
 
 from __future__ import annotations

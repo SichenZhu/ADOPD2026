@@ -172,3 +172,10 @@ The tests cover strict grouping parsing, retry after malformed output, marked
 view rendering, NMS, merge acceptance and rejection, singleton fallback,
 latest-attempt aggregation, and the complete per-page preparation-to-output
 contract.
+
+## License
+
+The original Agentic Refinement Workflow code is licensed under the
+[Apache License 2.0](../LICENSE). RF-DETR, YOLOv12, the grouping model, and all
+associated checkpoints remain subject to their respective upstream terms. See
+the repository's [third-party notices](../THIRD_PARTY_NOTICES.md).

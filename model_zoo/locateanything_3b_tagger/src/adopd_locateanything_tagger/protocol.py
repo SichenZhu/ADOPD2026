@@ -1,3 +1,6 @@
+# Copyright 2026 ADOPD2026 Authors
+# SPDX-License-Identifier: Apache-2.0
+
 """Dual-image prompt, preprocessing, and response parsing."""
 
 from __future__ import annotations

@@ -1,3 +1,6 @@
+# Copyright 2026 ADOPD2026 Authors
+# SPDX-License-Identifier: Apache-2.0
+
 """Evaluate every tagged public mask and retain raw model responses."""
 
 from __future__ import annotations

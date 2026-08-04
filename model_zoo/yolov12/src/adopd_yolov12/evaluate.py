@@ -1,3 +1,6 @@
+# Copyright 2026 ADOPD2026 Authors
+# SPDX-License-Identifier: Apache-2.0
+
 """Evaluate YOLOv12 on embedded ADOPD images and save raw numeric outputs."""
 
 from __future__ import annotations

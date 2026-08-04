@@ -1,3 +1,6 @@
+# Copyright 2026 ADOPD2026 Authors
+# SPDX-License-Identifier: Apache-2.0
+
 """Export public tagged masks to the native dual-image SFT recipe."""
 
 from __future__ import annotations

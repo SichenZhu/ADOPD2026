@@ -1,3 +1,6 @@
+# Copyright 2026 ADOPD2026 Authors
+# SPDX-License-Identifier: Apache-2.0
+
 """Initialize or exactly resume YOLOv12 training on prepared ADOPD data."""
 
 from __future__ import annotations

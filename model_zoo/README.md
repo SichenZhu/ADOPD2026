@@ -79,3 +79,11 @@ remain inspectable and retryable.
 
 All nine training and inference paths were exercised against the final public
 Parquet schema before release.
+
+## License
+
+The original ADOPD2026 adapters are licensed under the repository's
+[Apache License 2.0](../LICENSE). Upstream frameworks, compatibility overlays,
+base models, and released checkpoints retain their own license and use terms.
+See the [third-party notices](../THIRD_PARTY_NOTICES.md) and each adapter's
+`upstream.json` before use or redistribution.

@@ -1,3 +1,6 @@
+# Copyright 2026 ADOPD2026 Authors
+# SPDX-License-Identifier: Apache-2.0
+
 """Shared region-marker + ROI-crop utilities for ADOPD dual-image region tagging.
 
 ONE source of truth imported by BOTH the training dataloader

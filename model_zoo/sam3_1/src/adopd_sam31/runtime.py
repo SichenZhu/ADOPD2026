@@ -1,3 +1,6 @@
+# Copyright 2026 ADOPD2026 Authors
+# SPDX-License-Identifier: Apache-2.0
+
 """Resident SAM3.1 entity-segmentation inference."""
 
 from __future__ import annotations

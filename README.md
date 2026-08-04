@@ -165,9 +165,21 @@ discarding successful outputs. Before release, all nine training adapters and
 checkpoint inference paths were exercised against the final ADOPD2026 Parquet
 schema.
 
+## License
+
+Original ADOPD2026 source code in this repository is licensed under the
+[Apache License 2.0](LICENSE). See [NOTICE](NOTICE) for attribution.
+
+Third-party frameworks, compatibility overlays, model architectures, and model
+checkpoints are not relicensed by this repository. They remain subject to their
+respective upstream licenses and use terms; see
+[Third-Party Software and Model Notices](THIRD_PARTY_NOTICES.md). The
+[ADOPD2026 dataset](https://huggingface.co/datasets/adopd/adopd2026) is
+distributed separately under the license stated in its dataset card.
+
 ## Citation
 
-Please cite the ADOPD2026 and ADOPD2024 papers.
+Please cite the ADOPD2026 and ADOPD 2024 papers.
 
 ```bibtex
 @misc{zhu2026thinkingwithanchors,
@@ -189,6 +201,6 @@ Please cite the ADOPD2026 and ADOPD2024 papers.
 
 ## Acknowledgements
 
-This release builds on LocateAnything/Eagle, RF-DETR, YOLOv12, and SAM3. Follow
-the license and acceptable-use terms of each upstream repository and released
-checkpoint.
+This release builds on LocateAnything/Eagle, RF-DETR, YOLOv12, and SAM3. Their
+upstream repositories and released checkpoints remain governed by their own
+license and acceptable-use terms.

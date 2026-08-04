@@ -1,3 +1,6 @@
+# Copyright 2026 ADOPD2026 Authors
+# SPDX-License-Identifier: Apache-2.0
+
 """Deterministic SAM3.1 training view over ADOPD Parquet rows."""
 
 from __future__ import annotations

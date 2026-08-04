@@ -1,3 +1,6 @@
+# Copyright 2026 ADOPD2026 Authors
+# SPDX-License-Identifier: Apache-2.0
+
 """Materialize exact JPEG bytes for upstream loaders that require image paths."""
 
 from __future__ import annotations

@@ -1,3 +1,6 @@
+# Copyright 2026 ADOPD2026 Authors
+# SPDX-License-Identifier: Apache-2.0
+
 """Evaluate SAM3.1 over a deterministic ADOPD split or shard."""
 
 from __future__ import annotations

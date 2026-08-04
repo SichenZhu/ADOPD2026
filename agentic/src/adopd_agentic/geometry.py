@@ -1,3 +1,6 @@
+# Copyright 2026 ADOPD2026 Authors
+# SPDX-License-Identifier: Apache-2.0
+
 """Geometry operations used by the detector-fusion and grouping stages."""
 
 from __future__ import annotations
