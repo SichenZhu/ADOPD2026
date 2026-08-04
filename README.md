@@ -167,7 +167,7 @@ schema.
 
 ## Citation
 
-Please cite the ADOPD2026 and ADOPD 2024 papers.
+Please cite the ADOPD2026 and ADOPD2024 papers.
 
 ```bibtex
 @misc{zhu2026thinkingwithanchors,
