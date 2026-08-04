@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "reshard_after_forward": true,
+  "activation_checkpointing": true,
+  "cpu_ram_efficient_loading": false,
+  "state_dict_type": "FULL_STATE_DICT",
+  "auto_wrap_policy": "TRANSFORMER_BASED_WRAP",
+  "transformer_layer_cls_to_wrap": [
+    "Qwen2DecoderLayer",
+    "MoonVitEncoderLayer"
+  ]
+}

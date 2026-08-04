@@ -1,0 +1,6 @@
+{
+  "name": "Eagle",
+  "repository": "https://github.com/NVlabs/Eagle.git",
+  "commit": "8442db3b79f7fd2357e468e6eecdd9b6a82049ff",
+  "overlay": "overlays/Eagle"
+}

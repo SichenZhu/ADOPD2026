@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "adopd-agentic"
+version = "0.1.0"
+description = "Marked-view detector grouping for grounded document reasoning"
+requires-python = ">=3.10"
+dependencies = [
+  "ensemble-boxes>=1.0.9",
+  "numpy>=1.24",
+  "openai>=1.30",
+  "Pillow>=10.0",
+]
+
+[project.optional-dependencies]
+test = ["pytest>=8.0"]
+
+[project.scripts]
+adopd-agentic-evaluate = "adopd_agentic.evaluate:main"
+adopd-agentic-score = "adopd_agentic.score:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+adopd_agentic = ["py.typed"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

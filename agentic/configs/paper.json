@@ -1,0 +1,16 @@
+{
+  "detector_threshold": 0.05,
+  "wbf_iou_threshold": 0.55,
+  "nms_iou_threshold": 0.6,
+  "max_numbered_boxes": 30,
+  "marked_view_long_edge": 1400,
+  "grouping_protocol": "two_pass",
+  "thinking_max_tokens": 1600,
+  "final_max_tokens": 600,
+  "temperature": 0.0,
+  "geo_fill_minimum": 0.55,
+  "geo_x_overlap_minimum": 0.5,
+  "geo_max_union_height_fraction": 0.9,
+  "geo_max_union_area_fraction": 0.6,
+  "geo_max_boxes": 20
+}

@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "adopd-locateanything"
+version = "0.2.0"
+description = "LocateAnything training and inference adapters for ADOPD"
+requires-python = ">=3.10"
+dependencies = [
+  "numpy>=1.24",
+  "Pillow>=10.0",
+  "torch>=2.2",
+  "accelerate>=1.14,<2",
+  "peft>=0.12",
+  "transformers>=5.14,<5.15",
+]
+
+[project.optional-dependencies]
+test = ["pytest>=8.0"]
+
+[project.scripts]
+adopd-locany-prepare = "adopd_locateanything.prepare_data:main"
+adopd-locany-train = "adopd_locateanything.train:main"
+adopd-locany-infer = "adopd_locateanything.infer:main"
+adopd-locany-evaluate = "adopd_locateanything.evaluate:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

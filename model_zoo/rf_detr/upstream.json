@@ -1,0 +1,6 @@
+{
+  "name": "rf-detr",
+  "repository": "https://github.com/roboflow/rf-detr.git",
+  "ref": "1.7.0.rc0",
+  "commit": "7f2490d4ece5a894b6bfe69e876a1d5d9936e2e1"
+}

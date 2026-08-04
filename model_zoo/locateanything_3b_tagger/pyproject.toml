@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "adopd-locateanything-tagger"
+version = "0.1.0"
+description = "Dual-image LocateAnything region tagger for ADOPD"
+requires-python = ">=3.10"
+dependencies = [
+  "numpy>=1.24",
+  "opencv-python-headless>=4.8",
+  "Pillow>=10.0",
+  "torch>=2.2",
+  "accelerate>=1.14,<2",
+  "peft>=0.12",
+  "transformers>=5.14,<5.15",
+]
+
+[project.optional-dependencies]
+test = ["pytest>=8.0"]
+
+[project.scripts]
+adopd-locany-tagger-prepare = "adopd_locateanything_tagger.prepare_data:main"
+adopd-locany-tagger-train = "adopd_locateanything_tagger.train:main"
+adopd-locany-tagger-infer = "adopd_locateanything_tagger.infer:main"
+adopd-locany-tagger-evaluate = "adopd_locateanything_tagger.evaluate:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

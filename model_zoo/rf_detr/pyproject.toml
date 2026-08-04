@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "adopd-rf-detr"
+version = "0.2.0"
+description = "RF-DETR training and inference adapters for ADOPD"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24", "Pillow>=10.0"]
+
+[project.scripts]
+adopd-rfdetr-prepare = "adopd_rfdetr.prepare_data:main"
+adopd-rfdetr-train = "adopd_rfdetr.train:main"
+adopd-rfdetr-infer = "adopd_rfdetr.infer:main"
+adopd-rfdetr-evaluate = "adopd_rfdetr.evaluate:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

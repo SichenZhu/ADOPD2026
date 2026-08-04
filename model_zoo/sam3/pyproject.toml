@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "adopd-sam3"
+version = "0.1.0"
+description = "SAM3 training and inference adapters for ADOPD"
+requires-python = ">=3.10"
+dependencies = [
+  "einops>=0.7",
+  "numpy>=1.26,<2",
+  "Pillow>=10.0",
+  "pycocotools>=2.0.7",
+  "torch>=2.2",
+]
+
+[project.scripts]
+adopd-sam3-train = "adopd_sam3.train:main"
+adopd-sam3-infer = "adopd_sam3.infer:main"
+adopd-sam3-evaluate = "adopd_sam3.evaluate:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

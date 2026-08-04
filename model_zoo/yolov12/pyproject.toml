@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "adopd-yolov12"
+version = "0.2.0"
+description = "YOLOv12 training and inference adapters for ADOPD"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24", "Pillow>=10.0"]
+
+[project.scripts]
+adopd-yolo-prepare = "adopd_yolov12.prepare_data:main"
+adopd-yolo-train = "adopd_yolov12.train:main"
+adopd-yolo-infer = "adopd_yolov12.infer:main"
+adopd-yolo-evaluate = "adopd_yolov12.evaluate:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
