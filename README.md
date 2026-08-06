@@ -2,6 +2,7 @@
   <img src="assets/adopd-headline.png" width="100%" alt="ADOPD2026: From Page Decomposition to Grounded Document Reasoning">
   <p><strong>Model training, inference, and marked-view text-block refinement for ADOPD2026</strong></p>
   <p>
+    <a href="https://arxiv.org/abs/2608.04424">arXiv</a> |
     <a href="https://sichenzhu.github.io/thinking-with-anchors/">Project</a> |
     <a href="https://huggingface.co/datasets/adopd/adopd2026">Dataset</a> |
     <a href="model_zoo/README.md">Model Zoo</a> |
@@ -182,10 +183,14 @@ distributed separately under the license stated in its dataset card.
 Please cite the ADOPD2026 and ADOPD 2024 papers.
 
 ```bibtex
-@misc{zhu2026thinkingwithanchors,
-  title={Thinking with Anchors: Grounded and Efficient Document Reasoning},
+@misc{zhu2026thinkinganchorsgroundedefficient,
+  title={Thinking with Anchors: Grounded and Efficient Document Reasoning}, 
   author={Sichen Zhu and Yuchen Zhu and Wenzhuo Xu and Jason Kuen and Wanrong Zhu and Jing Shi and Xuan Shen and Quanyi Wang and Yiwei Wang and Yujun Cai and Bing Shuai and Qin Zhang and Yongxin Chen and Shilong Liu and Molei Tao and Jiuxiang Gu},
-  year={2026}
+  year={2026},
+  eprint={2608.04424},
+  archivePrefix={arXiv},
+  primaryClass={cs.CV},
+  url={https://arxiv.org/abs/2608.04424}, 
 }
 ```
 
